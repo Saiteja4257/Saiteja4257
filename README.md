@@ -3,6 +3,7 @@
   <img alt="Building useful software" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=539BF5&center=true&vCenter=true&width=640&lines=Full+Stack+Developer;Building+AI-powered+applications;Exploring+real-time+systems+and+cloud;Solving+problems+with+Java" />
 
   <a href="https://github.com/Saiteja4257"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Saiteja4257-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://leetcode.com/u/Saiteja4257/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
   <a href="https://codeforces.com/profile/saiteja4257"><img alt="Codeforces" src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" /></a>
   <a href="https://www.codechef.com/users/saiteja4257"><img alt="CodeChef" src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" /></a>
 </div>
@@ -56,6 +57,12 @@ I build full-stack products with a focus on practical AI features, responsive in
 
 ## 🧩 Competitive programming
 
+<div align="center">
+  <a href="https://leetcode.com/u/Saiteja4257/"><img width="85%" alt="Live LeetCode statistics and submission heatmap" src="https://leetcard.jacoblin.cool/Saiteja4257?theme=dark&colors=0d1117,161b22,c9d1d9,8b949e,539bf5,3fb950,d29922,f85149&font=Fira%20Code&radius=12&ext=heatmap" /></a>
+  <p><b>500+ Java problems solved · 100 Days Badge 2026</b></p>
+</div>
+
+- **[LeetCode](https://leetcode.com/u/Saiteja4257/)** — data structures, algorithms and SQL
 - **[Codeforces](https://codeforces.com/profile/saiteja4257)** — contest practice and algorithmic problem solving
 - **[CodeChef](https://www.codechef.com/users/saiteja4257)** — coding practice and competitive programming
 
